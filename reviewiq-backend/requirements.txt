@@ -1,0 +1,9 @@
+fastapi
+uvicorn
+anthropic
+requests
+rapidfuzz
+langdetect
+python-multipart
+python-dotenv
+pandas
